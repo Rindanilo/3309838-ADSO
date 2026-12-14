@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    border: 2px solid rgb(252, 252, 252);
+
+}
+
+body {
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ced4b2;
+}
+
+nav {
+    background-color: #65C556;
+}
+
+main {
+    background-color: #689E5F;
+}
+
+section {
+    background-color: #57EF40;
+}
+
+aside {
+    background-color: #5A7056;
+}
+
+footer {
+    background-color: #3D463C;
+}
+
+.altura {
+    height: 200px;
+}
